@@ -1,0 +1,17 @@
+[project]
+name = "sqlite-mcp-langchain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncio>=4.0.0",
+    "dotenv>=0.9.9",
+    "langchain==0.3.25",
+    "langchain-google-genai==2.1.4",
+    "langchain-mcp-adapters==0.0.11",
+    "langgraph>=0.2.0",
+    "langgraph-prebuilt>=0.6.4",
+    "mcp[cli]==1.8.1",
+    "python-dotenv>=1.1.1",
+]
